@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-05-11"
+lastupdated: "2026-11-05"
 
 keywords: virtual server instance migration, Classic to VPC, virtual server migration, VPC architecture, security groups, floating IP
 
@@ -253,6 +253,6 @@ Complete the following steps to finalize your migration and prepare for ongoing 
 
 * [VPC documentation](/docs/vpc)
 * [VPC CLI reference](/docs/vpc?topic=vpc-vpc-reference)
-* [VPC API reference](/apidocs/vpc)
+* [VPC API reference](/docs/apis/vpc)
 * [VPC Terraform provider](https://registry.terraform.io/providers/IBM-Cloud/ibm/latest/docs){: external}
 * [IBM Cloud Architecture Center](https://www.ibm.com/think/architectures/patterns){: external}
