@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-10-26"
+lastupdated: "2026-11-05"
 
 keywords: vpc firewall, firewall deployment, high availability, fortinet,
   palo alto, juniper, check point, f5, transit vpc, sdn connector
@@ -528,7 +528,7 @@ The following table lists the available Active/Passive HA (single zone) firewall
 * Applications that can tolerate zone-level outages
 * Standard enterprise firewall high availability deployments
 
-For Fortinet FortiGate virtual server instance deployment guidance, see [Transit VPC with FortiGate Solution Guide](/docs/pattern-transit-vpc-fortigate) and [FortiGate with SDN Connector](/docs/pattern-transit-vpc?topic=pattern-transit-vpc-transit-vpc#fortigate-with-SDN-connector).
+For Fortinet FortiGate virtual server instance deployment guidance, see [Transit VPC with FortiGate Solution Guide](/docs/pattern-transit-vpc-fortigate) and [FortiGate with SDN Connector](/docs/pattern-transit-vpc?topic=pattern-transit-vpc-transit-vpc#fortigate-with-sdn-connector).
 
 ### Active/Passive HA (multizone)
 {: #active-passive-multizone}
@@ -599,7 +599,7 @@ Multiple firewall instances actively process traffic across multiple availabilit
 
 * The firewall must support the BGP routing protocol.
 * Any vendor with BGP capability is supported for BGP-based deployments.
-* For more information, see [Virtual firewall appliances with BGP Over GRE](/docs/pattern-transit-vpc?topic=pattern-transit-vpc-transit-vpc#Virtual-firewall-Appliances-with-BGP-over-GRE).
+* For more information, see [Virtual firewall appliances with BGP Over GRE](/docs/pattern-transit-vpc?topic=pattern-transit-vpc-transit-vpc#virtual-firewall-appliances-with-bgp-over-gre).
 
 Stateful inspection in Active/Active designs requires symmetric routing through the same firewall instance. When asymmetric routing can occur, some firewall vendors (including Fortinet FortiGate and supported Palo Alto Networks deployments) use state synchronization mechanisms. Examples include Fortinet FortiGate Session Life Support Protocol (FGSP) and equivalent session synchronization features that maintain session continuity across instances.
 
@@ -738,7 +738,7 @@ Technical details
     * The SDN Connector is not used for bare metal failover. Instead, failover is typically implemented through virtual network floating interfaces or customer-managed mechanisms. Therefore, virtual network floating interfaces are limited to movement within the same subnet and support failover only within a single zone.
     * Tested vendors: Fortinet (PCI pass-through and `macvtap`) and Palo Alto (`macvtap`).
 
-For more information, see [Virtual firewalls on VPC Bare Metal servers](/docs/pattern-transit-vpc?topic=pattern-transit-vpc-transit-vpc#Virtual-firewall-Appliances-on-VPC-Bare-Metals).
+For more information, see [Virtual firewalls on VPC Bare Metal servers](/docs/pattern-transit-vpc?topic=pattern-transit-vpc-transit-vpc#virtual-firewall-appliances-on-vpc-bare-metals).
 
 Virtual server instance deployments are recommended for most use cases because of flexibility, ease of management, and hourly billing.
 {: tip}
@@ -982,7 +982,7 @@ Simplicity
 Performance
 :   Efficient Layer 4 load balancing.
 
-For more information, see [Virtual firewall appliances with network load balancer for traffic management](/docs/pattern-transit-vpc?topic=pattern-transit-vpc-transit-vpc#Virtual-firewall-Appliances-with-NLB).
+For more information, see [Virtual firewall appliances with network load balancer for traffic management](/docs/pattern-transit-vpc?topic=pattern-transit-vpc-transit-vpc#virtual-firewall-appliances-with-nlb).
 
 ### Custom images, BYOA, and vendor support
 {: #custom-images-byoa-vendor-support}

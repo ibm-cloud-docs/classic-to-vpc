@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-10-06"
+lastupdated: "2026-11-05"
 
 keywords: migration, migrate, migrating, migrate data, data migration
 
@@ -46,7 +46,7 @@ Before you create your {{site.data.keyword.tg_full_notm}}, review the following 
 
 - Ensure that Virtual Router Forwarding (VRF) is enabled on the classic infrastructure.
 - Ensure that the IP network spaces don't overlap. Your VPC IP address must not be present in the classic infrastructure IP range.
-- Ensure that your classic infrastructure data centers can connect to VPC. See [Transit Gateway-compatible classic data centers](/docs/transit-gateway?topic=transit-gateway-tg-locations#szr-table).
+- Ensure that your classic infrastructure data centers can connect to VPC. See [Transit Gateway-compatible classic data centers](/docs/transit-gateway?topic=transit-gateway-tg-locations#classic-dc-table).
 - Ensure that Classic and VPC access control lists (ACLs) and security groups are configured to allow ICMP and SSH/TCP connections.
 
 * [Planning for {{site.data.keyword.tg_full_notm}}](/docs/transit-gateway?topic=transit-gateway-helpful-tips)
