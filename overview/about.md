@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-10-06"
+lastupdated: "2026-11-09"
 
 keywords: migration, migrate, migrating, migrate infrastructure, cloud migration
 
@@ -22,6 +22,8 @@ The four-phase migration approach: Assess, Plan, Migrate, and Validate, applies 
 
 ## Planning your Classic to VPC migration
 {: #planning-classic-to-vpc}
+
+Ready to simplify your cloud migration journey? Get started with [{{site.data.keyword.mh_full_notm}}](https://cloud.ibm.com/migration){: external}.  {: fast-path}
 
 If you are migrating from classic infrastructure to VPC, the following topics guide you through the Assess, Plan, and Migrate phases in sequence.
 

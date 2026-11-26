@@ -2,7 +2,7 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-10-19"
+lastupdated: "2026-11-09"
 
 keywords: migration solutions, classic to vpc migration, third-party migration tools
 
@@ -19,6 +19,8 @@ Based on your environment and workloads, you can choose from several solutions t
 {: shortdesc}
 
 For a side-by-side comparison of VPC+ Cloud Migration, RackWare Management Module (RMM), and do-it-yourself (DIY) automation, see [Migration solutions](/docs/infrastructure-hub?topic=infrastructure-hub-about-migration-infra#migration-solutions) in the Infrastructure Hub documentation.
+
+Ready to simplify your cloud migration journey? Get started with [{{site.data.keyword.mh_full_notm}}](https://cloud.ibm.com/migration){: external} {: fast-path}
 
 ## VPC+ Cloud Migration
 {: #vpc-cloud-migration}
@@ -78,4 +80,4 @@ For more information, see [Infobell IT VPC Migration Service in the {{site.data.
 ## DIY migration
 {: #diy-migration}
 
-If you prefer to manage your migration without a third-party tool, you can use a DIY approach. DIY migration covers discovery, planning, provisioning, data migration, and cutover by using {{site.data.keyword.cloud_notm}}-native capabilities and open tooling.
+If you prefer to manage your migration without a third-party tool, you can use a DIY approach. DIY migration covers discovery, planning, provisioning, data migration, and cutover by using {{site.data.keyword.cloud_notm}}-native capabilities and open tooling. The [{{site.data.keyword.mh_full_notm}}](https://cloud.ibm.com/migration){: external} is a centralized platform for managing migrations across your container workloads and database services running on classic infrastructure to VPC.
