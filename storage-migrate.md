@@ -2,9 +2,9 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-05"
+lastupdated: "2026-11-30"
 
-keywords: migration, migrate, migrating, migrate data, data migration
+keywords: data migration, IBM Cloud classic infrastructure, VPC migration, rsync, block storage migration, file storage migration
 
 subcollection: classic-to-vpc
 
@@ -12,8 +12,11 @@ subcollection: classic-to-vpc
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Migrating data from IBM Cloud classic infrastructure to VPC
+# Migrate data from IBM Cloud classic to Virtual Private Cloud
 {: #data-migration-classic-to-vpc}
+
+Learn how to connect IBM Cloud classic infrastructure to Virtual Private Cloud and migrate data using tools like rsync including data migration.
+{: shortdesc}
 
 This guide shows you how to connect your {{site.data.keyword.cloud}} classic infrastructure to {{site.data.keyword.vpc_full}} and migrate your data, especially for block or file volumes, as part of your migration journey. While many different data migration tools are available, the guidance on this page uses `rsync`. `rsync` is an open source utility that provides fast, incremental file transfer between two devices. It is available for both Linux&reg; and Windows&reg; platforms.
 

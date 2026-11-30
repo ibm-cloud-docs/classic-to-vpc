@@ -2,9 +2,9 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-05"
+lastupdated: "2026-11-30"
 
-keywords: virtual server instance migration, Classic to VPC, virtual server migration, VPC architecture, security groups, floating IP
+keywords: virtual server instance migration, classic to VPC migration, IBM Cloud VPC, virtual server migration, VPC architecture, security groups
 
 subcollection: classic-to-vpc
 
@@ -12,10 +12,10 @@ subcollection: classic-to-vpc
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Migrating from Classic virtual server instance to VPC virtual server instance
+# Migrate classic virtual servers to IBM Cloud VPC: A step-by-step guide
 {: #migrate-classic-to-vpc}
 
-The migration process moves virtual server instances from Classic infrastructure to {{site.data.keyword.vpc_full}} (VPC) by re-creating the infrastructure in {{site.data.keyword.vpc_short}} with equivalent or enhanced capabilities. This migration guide provides a comprehensive overview of the migration process, including planning, execution, and post-migration optimization.
+Learn how to migrate virtual server instances from classic infrastructure to IBM Cloud Virtual Private Cloud (VPC) with enhanced security and by re-creating them with equivalent capabilities.
 {: shortdesc}
 
 ## Understanding the migration process

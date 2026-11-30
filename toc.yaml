@@ -45,7 +45,7 @@ toc:
       - topic: planning/performance-considerations.md
         navtitle: Performance considerations for migrating from Classic Infrastructure to VPC
       - topic: planning/prerequisites.md
-        navtitle: Prerequisites for Migration
+        navtitle: Prerequisites for migration
       - topicgroup:
           id: discovery
           label: Discover your Classic Infrastructure

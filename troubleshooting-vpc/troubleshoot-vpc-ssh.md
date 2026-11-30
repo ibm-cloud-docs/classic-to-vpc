@@ -1,10 +1,10 @@
 ---
 
 copyright:
-  years: 2026, 2026
-lastupdated: "2026-04-09"
+  years: 2026
+lastupdated: "2026-11-30"
 
-keywords: question about classic to vpc migration, accessing my vpc, ssh
+keywords: SSH connection issues, IBM Cloud VPC, virtual server SSH, troubleshoot SSH, classic to vpc migration
 
 subcollection: classic-to-vpc
 
@@ -14,11 +14,11 @@ content-type: troubleshoot
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Why am I unable to connect to my {{site.data.keyword.vsi_is_short}} using SSH?
+# Troubleshooting SSH connections to IBM Cloud virtual servers for VPC
 {: #troubleshoot-vpc-ssh-issues}
 {: troubleshoot}
 
-You provision a new virtual server instance, and it shows as running, but you cannot connect to it over SSH.
+Resolve issues connecting to your virtual servers for VPC using SSH by checking security groups, floating IP addresses, and SSH key configurations.
 {: shortdesc}
 
 ## What is happening?

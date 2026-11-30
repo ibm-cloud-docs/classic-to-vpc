@@ -1,10 +1,10 @@
 ---
 
 copyright:
-  years: 2026, 2026
-lastupdated: "2026-04-09"
+  years: 2026
+lastupdated: "2026-11-30"
 
-keywords: question about classic to vpc migration, performance
+keywords: application performance, IBM Cloud VPC, slow virtual server, troubleshoot performance, classic to vpc migration
 
 subcollection: classic-to-vpc
 
@@ -14,11 +14,11 @@ content-type: troubleshoot
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Why is my application performance slower than classic virtual server instance?
+# Troubleshooting slow application performance IBM Cloud virtual servers
 {: #troubleshoot-vpc-performance-issues}
 {: troubleshoot}
 
-Your application is running slowly and is not handling requests at the same scale as your classic virtual server instance.
+Resolve slow application performance issues on IBM Cloud virtual servers by identifying and addressing potential causes such as undersized instance.
 {: shortdesc}
 
 ## What is happening?
