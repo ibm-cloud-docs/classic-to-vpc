@@ -1,42 +1,51 @@
 ---
 
 copyright:
-  years: 2026, 2026
-lastupdated: "2026-04-07"
+  years: 2026
+lastupdated: "2026-11-30"
 
-keywords: VSI, Classic Infrastructure, Migration
+keywords: VSI, classic infrastructure, migration, classic to vpc migration, virtual server migration, IBM Cloud VPC, lift and shift
 
 subcollection: classic-to-vpc
-ai-gen-assist: wca
 
 ---
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Overview of Classic to VPC Migration
+# Migrating from classic to IBM Cloud VPC: A step-by-step guide
 {: #overview}
 
-This documentation outlines the process of migrating virtual server instances from a Classic infrastructure to the {{site.data.keyword.vpc_full}} (VPC). It covers essential steps, including preparing the source and target environments, creating a migration plan, and running the migration by using the {{site.data.keyword.cloud_notm}} CLI or API. The guide also addresses potential issues and best practices for a seamless transition.
+Learn how to migrate virtual server instances from classic infrastructure to IBM Cloud Virtual Private Cloud (VPC) with our comprehensive guide.
 {: shortdesc}
 
 ## Approaches to migration
-{: #migration-approach}
+{: #migration-approaches}
 
-At a high level, you can approach migration in several different ways. The most common approaches include:
+You can approach migration in the following ways:
 
-* **Lift-and-Shift:** This approach involves moving the application or workload to the cloud with minimal changes, essentially lifting it from its current environment and shifting it to the new one.
+Lift-and-Shift
+:   Move the application or workload to the cloud with minimal changes, essentially lifting it from its current environment and shifting it to the new one.
 
-* **Rebuild-System**: In this method, the application or workload is rebuilt in the target cloud environment, allowing for necessary updates, optimizations, and customizations during the rebuild process.
+Rebuild
+:   Rebuild the application or workload in the target cloud environment, which allows for necessary updates, optimizations, and customizations during the rebuild process.
 
-* **Replatform**: This approach involves modifying the application or workload to take advantage of cloud environment services, while still maintaining the original architecture.
+Replatform
+:   Modify the application or workload to take advantage of cloud environment services, while still maintaining the original architecture.
 
-* **Rearchitect**: In this strategy, the application or workload is redesigned for the cloud, often by using microservices, containers, and serverless architectures to maximize scalability, agility, and efficiency.
+Rearchitect
+:   Redesign the application or workload for the cloud by using microservices, containers, and serverless architectures to improve scalability, agility, and efficiency.
 
-The choice of approach hinges on various factors, including migration objectives, available time, required effort, and associated costs.
+The choice of approach depends on various factors, including migration objectives, available time, required effort, and associated costs.
 
 ### Recommended approach
 {: #recommended-approach}
 
-To begin migrating your classic virtual server instances efficiently, rebuild your system on {{site.data.keyword.vpc_short}}. With this approach, you can move to the latest supported operating system and take advantage of updated security fixes. It also helps you to adjust your continuous delivery pipelines to redeploy the application on new {{site.data.keyword.vpc_short}} instances. This approach is often the most efficient and cost-effective way to migrate, as you can optimize your application for the cloud environment and minimize downtime and disruption.
+To begin migrating your classic virtual server instances, rebuild your system on {{site.data.keyword.vpc_short}}. With this approach, you can move to the latest supported operating system and apply updated security fixes. It also allows you to adjust your continuous delivery pipelines to redeploy the application on new {{site.data.keyword.vpc_short}} instances.
 
-![Diagram depicting the various approaches to migrating virtual servers](../images/ImageDecisionTree.jpg "Diagram depicting the various approaches to migrating virtual servers"){: caption="Diagram depicting the different approaches to migrating virtual servers" caption-side="bottom"}
+![Migration path decision tree](../images/ImageDecisionTree.jpg "Decision tree showing three migration paths based on OS state: newer OS leads to choosing a stock image and cloud-init deployment; near end-of-support OS leads to upgrading the OS and capturing a custom image in VPC; legacy OS with complex deployment leads to preparing for VPC, converting an image template to a custom image, and verifying boot"){: caption="Migration path decision tree by OS state" caption-side="bottom"}
+
+## Next steps
+{: #overview-next-steps}
+
+* Review the [prerequisites](/docs/classic-to-vpc?topic=classic-to-vpc-key-migration-prerequisites) before you begin your migration.
+* Explore the [migration solutions](/docs/classic-to-vpc?topic=classic-to-vpc-solutions) available to help you migrate your resources.

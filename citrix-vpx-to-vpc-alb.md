@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-09-04"
+lastupdated: "2026-11-30"
 
 keywords: Citrix VPX, load balancer migration, ALB, application load balancer, VPC load balancer, classic to vpc migration
 
@@ -12,10 +12,10 @@ subcollection: classic-to-vpc
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Migrating from Citrix VPX on IBM Cloud Classic to VPC Application Load Balancer
+# Migrate citrix VPX from IBM Cloud classic VPC application load
 {: #citrix-vpx-to-vpc-alb}
 
-Migrate your {{site.data.keyword.vpx_full_reg}} {{site.data.keyword.loadbalancer_short}} from {{site.data.keyword.cloud}} Classic Infrastructure to {{site.data.keyword.vpc_full}} Application Load Balancer (ALB). To complete the migration, re-create your load-balancing configuration in {{site.data.keyword.vpc_short}} by using native cloud capabilities.
+Simplify load balancing by migrating citrix netscaler VPX from IBM Cloud classic to IBM Cloud VPC application load balancer, leveraging native cloud.
 {: shortdesc}
 
 ## Understanding the migration

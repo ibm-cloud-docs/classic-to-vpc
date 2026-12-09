@@ -18,6 +18,9 @@ toc:
         navtitle: About Migration
       - topic: overview/overview.md
         navtitle: Overview of Classic to VPC Migration
+      - link:
+          label: Migration Hub
+          href: https://cloud.ibm.com/migration
   - navgroup:
       id: architecture
       topics:
@@ -45,7 +48,7 @@ toc:
       - topic: planning/performance-considerations.md
         navtitle: Performance considerations for migrating from Classic Infrastructure to VPC
       - topic: planning/prerequisites.md
-        navtitle: Prerequisites for Migration
+        navtitle: Prerequisites for migration
       - topicgroup:
           id: discovery
           label: Discover your Classic Infrastructure

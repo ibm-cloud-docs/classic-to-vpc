@@ -2,9 +2,9 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-10-06"
+lastupdated: "2026-11-30"
 
-keywords: discovery, inventory
+keywords: classic infrastructure discovery, inventory, IBM Cloud VPC, classic to vpc migration, migration planning
 
 subcollection: classic-to-vpc
 
@@ -12,10 +12,10 @@ subcollection: classic-to-vpc
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Discovery of classic infrastructure
+# Discovering classic infrastructure for IBM Cloud VPC migration
 {: #discover-classic-infrastructure}
 
-Before you migrate to {{site.data.keyword.vpc_full}}, create an inventory of your classic infrastructure resources and their configurations to support planning, cost estimation, and target environment mapping.
+Create an inventory of your classic infrastructure resources and configurations to plan, estimate costs, and map to target environments in IBM Cloud.
 {: shortdesc}
 
 You can view the inventory of all resources in your environment from the {{site.data.keyword.cloud}} dashboard. Having an inventory of classic infrastructure resources and their configurations helps with planning, cost estimation, and mapping to target configurations when you provision equivalent resources in the {{site.data.keyword.vpc_full}} (VPC) environment.

@@ -2,9 +2,9 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-10-31"
+lastupdated: "2026-11-30"
 
-keywords: pre-requisites, classic-to-vpc, tools
+keywords: pre-requisites, classic-to-vpc, migration prerequisites, IBM Cloud CLI, VRF, classic to vpc migration, migration tools
 
 subcollection: classic-to-vpc
 
@@ -12,13 +12,13 @@ subcollection: classic-to-vpc
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Prerequisites
+# Prerequisites for classic to IBM Cloud VPC migration
 {: #key-migration-prerequisites}
 
-Before you begin the Classic to {{site.data.keyword.vpc_full}} migration process, confirm that the required tools, capabilities, and configurations are in place as you prepare for the migration. The information on this page describes the key prerequisites that are needed to successfully complete the migration steps.
+Before migrating to IBM Cloud VPC, confirm that required tools and configurations are in place. Review key prerequisites for a successful migration.
 {: shortdesc}
 
-## Account virtual routing function enablement
+## Virtual routing function (VRF) enablement
 {: #vrf-enablement}
 
 To connect over {{site.data.keyword.IBM}} private network to {{site.data.keyword.vpc_short}} resources, your account with classic infrastructure resources needs to have virtual routing function ([VRF](/docs/account?topic=account-vrf-service-endpoint&interface=ui)) enabled. Confirm that your account is VRF enabled. No additional steps are required if VRF is already enabled.

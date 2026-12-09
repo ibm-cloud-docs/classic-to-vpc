@@ -2,9 +2,9 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-10-06"
+lastupdated: "2026-11-30"
 
-keywords: classic to vpc migration, networking
+keywords: compute migration, IBM Cloud VPC migration, classic to vpc migration, VPC profiles, high availability, networking
 
 subcollection: classic-to-vpc
 
@@ -12,10 +12,10 @@ subcollection: classic-to-vpc
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Migration decisions for compute
+# Migrating compute resources to IBM Cloud VPC: Key decisions
 {: #vpc-decisions-for-compute}
 
-Key references for {{site.data.keyword.vpc_full}} compute in migration scenarios are included here. You can migrate workloads to an existing {{site.data.keyword.vpc_short}} environment. You can also create a new {{site.data.keyword.vpc_short}} as part of the migration, by using the resource provisioning patterns and considerations that are described to support your transition.
+Learn about migration decisions for compute resources to IBM Cloud VPC, including locations, profiles, instance storage, and high availability.
 {: shortdesc}
 
 ## Locations and profiles
@@ -23,7 +23,7 @@ Key references for {{site.data.keyword.vpc_full}} compute in migration scenarios
 
 Locations are composed of regions (specific geographic areas) and zones (fault-tolerant data centers within a region). Review the [locations](/docs/overview?topic=overview-locations) and [service availability](/docs/overview?topic=overview-services_region).
 
-Review the [profiles](/docs/vpc?topic=vpc-profiles) and their availability. Not all profiles might be available in every region. Use the following {{site.data.keyword.cloud_notm}} CLI commands to retrieve the list of profiles available in a region.
+Review the [profiles](/docs/vpc?topic=vpc-profiles) and their availability. Profile availability varies by region. Use the following {{site.data.keyword.cloud_notm}} CLI commands to retrieve the list of profiles available in a region.
 
 ```sh
 ibmcloud target -r <your-region>

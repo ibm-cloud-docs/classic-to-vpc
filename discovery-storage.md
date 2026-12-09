@@ -2,9 +2,9 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-10-06"
+lastupdated: "2026-11-30"
 
-keywords: storage, classic virtual server instance
+keywords: classic storage, block storage, file storage, storage migration, IBM Cloud VPC, classic virtual server instance
 
 subcollection: classic-to-vpc
 
@@ -12,10 +12,13 @@ subcollection: classic-to-vpc
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Discovery of classic storage resources
+# Discovering classic storage resources in IBM Cloud
 {: #discover-classic-storage-resources}
 
-{{site.data.keyword.cloud}} classic infrastructure offers the following storage options:
+Learn about IBM Cloud classic infrastructure storage options and how to gather information for migration, including block, file, portable, and local before you migrate to IBM Cloud VPC.
+{: shortdesc}
+
+{{site.data.keyword.cloud_notm}} classic infrastructure offers the following storage options:
 
 - **Local storage** is built on disks that are local to the virtual server host. Local storage provides improved disk read and write performance. For more information about available data centers for local SSD storage, see [Balanced local storage](/docs/virtual-servers?topic=virtual-servers-about-virtual-server-profiles#balanced-local-storage).
 

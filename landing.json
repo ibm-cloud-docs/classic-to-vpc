@@ -3,7 +3,6 @@
   "title": "Classic to VPC Migration",
   "introduction": "Modernizing infrastructure and workloads is a primary motivation for migration from Classic Infrastructure to VPC. Moving to VPC enables running your workloads on the latest generation of hardware and improves scalability, agility and efficiency while reducing maintenance burdens.",
   "product_page": "https://www.ibm.com/products/cloud/migrate",
-  "console_page": "/migration",
   "section_topics": {
     "links": [
       {
@@ -20,14 +19,7 @@
       }
     ]
   },
-  "section_highlights": [
-    {
-      "title": "Migrate to Cloud",
-      "description": "IBM Cloud offers the most open and secure public cloud for business, a next-generation hybrid multicloud platform, advanced data and AI capabilities, and deep enterprise expertise across 20 industries",
-      "href": "https://www.ibm.com/products/cloud/migrate",
-      "type": "white-paper"
-    }
-  ],
+  "section_highlights": [],
   "section_architectures": [],
   "section_updates": {
     "view_more": "/docs/classic-to-vpc?topic=classic-to-vpc-overview",

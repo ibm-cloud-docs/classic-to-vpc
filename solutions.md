@@ -2,9 +2,9 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-11-09"
+lastupdated: "2026-11-30"
 
-keywords: migration solutions, classic to vpc migration, third-party migration tools
+keywords: migration solutions, classic to vpc migration, VPC+ Cloud Migration, RackWare RMM, DIY migration, third-party migration tools
 
 subcollection: classic-to-vpc
 
@@ -12,15 +12,16 @@ subcollection: classic-to-vpc
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Migration solutions
+# Migrating to IBM Cloud VPC: Solutions and strategies
 {: #solutions}
 
-Based on your environment and workloads, you can choose from several solutions to migrate to {{site.data.keyword.vpc_full}} (VPC). There is no one-size-fits-all approach. The right choice depends on the complexity of your classic infrastructure environment and your modernization goals.
+Discover various migration solutions to move your workloads to IBM Cloud Virtual Private Cloud (VPC), tailored to your environment and modernization goals.
 {: shortdesc}
 
 For a side-by-side comparison of VPC+ Cloud Migration, RackWare Management Module (RMM), and do-it-yourself (DIY) automation, see [Migration solutions](/docs/infrastructure-hub?topic=infrastructure-hub-about-migration-infra#migration-solutions) in the Infrastructure Hub documentation.
 
-Ready to simplify your cloud migration journey? Get started with [{{site.data.keyword.mh_full_notm}}](https://cloud.ibm.com/migration){: external} {: fast-path}
+To get started in the {{site.data.keyword.cloud_notm}} console, open [{{site.data.keyword.mh_full_notm}}](https://cloud.ibm.com/migration){: external}.
+{: fast-path}
 
 ## VPC+ Cloud Migration
 {: #vpc-cloud-migration}
@@ -80,4 +81,4 @@ For more information, see [Infobell IT VPC Migration Service in the {{site.data.
 ## DIY migration
 {: #diy-migration}
 
-If you prefer to manage your migration without a third-party tool, you can use a DIY approach. DIY migration covers discovery, planning, provisioning, data migration, and cutover by using {{site.data.keyword.cloud_notm}}-native capabilities and open tooling. The [{{site.data.keyword.mh_full_notm}}](https://cloud.ibm.com/migration){: external} is a centralized platform for managing migrations across your container workloads and database services running on classic infrastructure to VPC.
+If you prefer to manage your migration without a third-party tool, you can use a DIY approach. DIY migration covers discovery, planning, provisioning, data migration, and cutover by using {{site.data.keyword.cloud_notm}} native capabilities and open tooling. The [{{site.data.keyword.mh_full_notm}}](https://cloud.ibm.com/migration){: external} is a centralized platform for managing migrations across your container workloads and database services running on classic infrastructure to {{site.data.keyword.vpc_short}}.

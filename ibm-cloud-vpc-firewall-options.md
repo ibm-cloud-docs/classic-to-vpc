@@ -2,9 +2,9 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-05"
+lastupdated: "2026-11-30"
 
-keywords: vpc firewall, firewall deployment, high availability, fortinet,
+keywords: VPC firewall options, IBM Cloud VPC, firewall deployment, high availability, fortinet,
   palo alto, juniper, check point, f5, transit vpc, sdn connector
 
 subcollection: classic-to-vpc
@@ -12,10 +12,10 @@ subcollection: classic-to-vpc
 
 {{site.data.keyword.attribute-definition-list}}
 
-# {{site.data.keyword.cloud_notm}} VPC firewall options
+# Configuring firewall options for IBM Cloud VPC deployments
 {: #vpc-firewall-options}
 
-{{site.data.keyword.vpc_full}} supports multiple firewall deployment options, including stand-alone, Active/Passive, and Active/Active high-availability configurations that you can deploy within a single availability zone or across multiple availability zones.
+Learn about the various firewall deployment options available for IBM Cloud Virtual Private Cloud, including stand-alone and high-availability.
 {: shortdesc}
 
 {{site.data.keyword.vpc_short}} is a Layer 3 software-defined network (SDN) that provides flexible firewall deployment options to meet various security and availability requirements. Unlike {{site.data.keyword.cloud_notm}} Classic infrastructure, which uses a Layer 2 network architecture, VPC uses a Layer 3 SDN architecture that supports multiple firewall implementation patterns.
