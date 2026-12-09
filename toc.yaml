@@ -18,6 +18,9 @@ toc:
         navtitle: About Migration
       - topic: overview/overview.md
         navtitle: Overview of Classic to VPC Migration
+      - link:
+          label: Migration Hub
+          href: https://cloud.ibm.com/migration
   - navgroup:
       id: architecture
       topics:
