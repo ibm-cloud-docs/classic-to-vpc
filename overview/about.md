@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-30"
+lastupdated: "2026-12-09"
 
 keywords: migration, migrate, migrating, migrate infrastructure, cloud migration, classic to vpc, IBM Cloud VPC, classic infrastructure migration
 
@@ -51,7 +51,7 @@ Complete these setup steps before you provision any {{site.data.keyword.vpc_shor
 
 After discovery and prerequisites are complete, provision your target environment and move your workloads.
 
-* [Setting up your VPC environment](/docs/classic-to-vpc?topic=classic-to-vpc-vpc-creating-steps). Follow these step-by-step instructions to provision resource groups, a {{site.data.keyword.vpc_short}}, subnets, security groups, SSH keys, and virtual server instances.
+* [Setting up your VPC environment](/docs/classic-to-vpc?topic=classic-to-vpc-vpc-creating-steps). Follow these step-by-step instructions to provision resource groups, {{site.data.keyword.vpc_short}}, subnets, security groups, SSH keys, and virtual server instances.
 * [Migration decisions for compute](/docs/classic-to-vpc?topic=classic-to-vpc-vpc-decisions-for-compute). Review this topic for profile selection, high availability and disaster recovery options, and deployable architectures.
 * [Migrating from Classic virtual server instance to VPC virtual server instance](/docs/classic-to-vpc?topic=classic-to-vpc-migrate-classic-to-vpc). Use this topic to complete the end-to-end migration process, from pre-migration planning through cutover and post-migration optimization.
 
