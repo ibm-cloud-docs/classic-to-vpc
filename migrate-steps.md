@@ -3,7 +3,7 @@
 copyright:
   years: 2026
 
-lastupdated: "2026-11-30"
+lastupdated: "2026-12-11"
 
 keywords: virtual server instance migration, Classic to VPC, virtual server migration, VPC architecture, security groups, floating IP
 
@@ -13,10 +13,10 @@ subcollection: classic-to-vpc
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Configuring your IBM Cloud Virtual Private Cloud environment
+# Configuring your {{site.data.keyword.vpc_full}} environment
 {: #vpc-creating-steps}
 
-Learn how to set up and configure your IBM Cloud Virtual Private Cloud environment, including creating a VPC, subnets, and virtual server instances.
+Learn how to set up and configure your {{site.data.keyword.vpc_full}} environment, including creating a VPC, subnets, and virtual server instances.
 {: shortdesc}
 
 ## Creating a resource group
@@ -72,7 +72,7 @@ Run the following command to define the IP address range that is used by your VP
 ibmcloud is vpc-address-prefix-create production-vpc us-south-1 prefix-us-south-1 10.240.0.0/16
 ```
 
-#### Creating an access control list (ACL)
+### Creating an access control list (ACL)
 {: #create-acls}
 
 For enhanced security, create [nondefault ACLs](/docs/vpc?topic=vpc-using-acls&interface=ui#updating-the-default-acl) to allow selective traffic to and from your subnet. This step is optional. An ACL can be attached to the subnet.

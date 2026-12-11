@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-30"
+lastupdated: "2026-12-11"
 
 keywords: VSI, classic infrastructure, migration, classic to vpc migration, virtual server migration, IBM Cloud VPC, lift and shift
 
@@ -12,10 +12,10 @@ subcollection: classic-to-vpc
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Migrating from classic to IBM Cloud VPC: A step-by-step guide
+# Overview of migrating from classic infrastructure to {{site.data.keyword.vpc_short}}
 {: #overview}
 
-Learn how to migrate virtual server instances from classic infrastructure to IBM Cloud Virtual Private Cloud (VPC) with our comprehensive guide.
+Learn how to migrate virtual server instances from classic infrastructure to {{site.data.keyword.vpc_full}} (VPC).
 {: shortdesc}
 
 ## Approaches to migration

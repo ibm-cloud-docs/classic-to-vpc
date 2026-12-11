@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-12-09"
+lastupdated: "2026-12-11"
 
 keywords: migration, migrate, migrating, migrate infrastructure, cloud migration, classic to vpc, IBM Cloud VPC, classic infrastructure migration
 
@@ -12,7 +12,7 @@ subcollection: classic-to-vpc
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Migrating to IBM Cloud: A step-by-step guide for ibm cloud migration
+# About migration to {{site.data.keyword.cloud_notm}}
 {: #about-migration-infra}
 
 A migration can range from moving a single virtual server instance to moving an entire application environment, pod, or full data center along with all its supporting components.

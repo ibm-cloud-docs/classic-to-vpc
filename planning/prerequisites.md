@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-30"
+lastupdated: "2026-12-11"
 
 keywords: pre-requisites, classic-to-vpc, migration prerequisites, IBM Cloud CLI, VRF, classic to vpc migration, migration tools
 
@@ -12,10 +12,10 @@ subcollection: classic-to-vpc
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Prerequisites for classic to IBM Cloud VPC migration
+# Prerequisites for migrating from classic to {{site.data.keyword.vpc_short}}
 {: #key-migration-prerequisites}
 
-Before migrating to IBM Cloud VPC, confirm that required tools and configurations are in place. Review key prerequisites for a successful migration.
+Before you migrate to {{site.data.keyword.vpc_full}}, confirm that the required tools and configurations are in place. Review the key prerequisites for a successful migration.
 {: shortdesc}
 
 ## Virtual routing function (VRF) enablement

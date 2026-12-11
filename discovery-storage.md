@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-30"
+lastupdated: "2026-12-11"
 
 keywords: classic storage, block storage, file storage, storage migration, IBM Cloud VPC, classic virtual server instance
 
@@ -12,10 +12,10 @@ subcollection: classic-to-vpc
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Discovering classic storage resources in IBM Cloud
+# Discovering classic storage resources in {{site.data.keyword.cloud_notm}}
 {: #discover-classic-storage-resources}
 
-Learn about IBM Cloud classic infrastructure storage options and how to gather information for migration, including block, file, portable, and local before you migrate to IBM Cloud VPC.
+Learn about the classic infrastructure storage options (local, block, file, and portable SAN) and the information to gather about them before you migrate to {{site.data.keyword.vpc_full}}.
 {: shortdesc}
 
 {{site.data.keyword.cloud_notm}} classic infrastructure offers the following storage options:

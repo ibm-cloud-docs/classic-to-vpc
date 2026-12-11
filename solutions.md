@@ -2,7 +2,7 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-11-30"
+lastupdated: "2026-12-11"
 
 keywords: migration solutions, classic to vpc migration, VPC+ Cloud Migration, RackWare RMM, DIY migration, third-party migration tools
 
@@ -15,7 +15,7 @@ subcollection: classic-to-vpc
 # Migrating to IBM Cloud VPC: Solutions and strategies
 {: #solutions}
 
-Discover various migration solutions to move your workloads to IBM Cloud Virtual Private Cloud (VPC), tailored to your environment and modernization goals.
+Discover migration solutions that move your workloads to {{site.data.keyword.vpc_full}} (VPC), based on your environment and modernization goals.
 {: shortdesc}
 
 For a side-by-side comparison of VPC+ Cloud Migration, RackWare Management Module (RMM), and do-it-yourself (DIY) automation, see [Migration solutions](/docs/infrastructure-hub?topic=infrastructure-hub-about-migration-infra#migration-solutions) in the Infrastructure Hub documentation.
@@ -81,4 +81,6 @@ For more information, see [Infobell IT VPC Migration Service in the {{site.data.
 ## DIY migration
 {: #diy-migration}
 
-If you prefer to manage your migration without a third-party tool, you can use a DIY approach. DIY migration covers discovery, planning, provisioning, data migration, and cutover by using {{site.data.keyword.cloud_notm}} native capabilities and open tooling. The [{{site.data.keyword.mh_full_notm}}](https://cloud.ibm.com/migration){: external} is a centralized platform for managing migrations across your container workloads and database services running on classic infrastructure to {{site.data.keyword.vpc_short}}.
+If you prefer to manage your migration without a third-party migration solution, you can use a do-it-yourself (DIY) approach. DIY migration covers discovery, planning, provisioning, data migration, and cutover by using {{site.data.keyword.cloud_notm}} native capabilities and open source or third-party tools.
+
+The [{{site.data.keyword.mh_full_notm}}](https://cloud.ibm.com/migration){: external} is a centralized platform for managing migrations of container workloads and database services from classic infrastructure to {{site.data.keyword.vpc_short}}. It guides and tracks the migration of those workloads only, so you still need to complete the other migration tasks. You can use {{site.data.keyword.mh_full_notm}} with a DIY migration or in combination with other migration solutions.

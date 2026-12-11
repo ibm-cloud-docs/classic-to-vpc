@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-30"
+lastupdated: "2026-12-11"
 
 keywords: compute migration, IBM Cloud VPC migration, classic to vpc migration, VPC profiles, high availability, networking
 
@@ -12,10 +12,10 @@ subcollection: classic-to-vpc
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Migrating compute resources to IBM Cloud VPC: Key decisions
+# Migrating compute resources to {{site.data.keyword.vpc_short}}: Key decisions
 {: #vpc-decisions-for-compute}
 
-Learn about migration decisions for compute resources to IBM Cloud VPC, including locations, profiles, instance storage, and high availability.
+Learn about migration decisions for compute resources in {{site.data.keyword.vpc_full}}, including locations, profiles, instance storage, and high availability.
 {: shortdesc}
 
 ## Locations and profiles

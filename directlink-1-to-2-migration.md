@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-30"
+lastupdated: "2026-12-11"
 
 keywords: direct link migration, direct link on classic, direct link 1.0, direct link 2.0, BGP migration, traffic cutover, IBM Cloud network migration
 
@@ -12,10 +12,10 @@ subcollection: classic-to-vpc
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Migrate to direct link 2.0: Upgrade from classic infrastructure
+# Migrating from Direct Link on Classic (1.0) to Direct Link (2.0)
 {: #migrate-directlink-1-to-2}
 
-Learn how to migrate from direct link on classic to direct link 2.0 on IBM Cloud using a graceful traffic shift or hard cutover.
+Learn how to migrate traffic from {{site.data.keyword.dlc_short}} (1.0) to {{site.data.keyword.dl_short}} (2.0) on {{site.data.keyword.cloud}} by using either a graceful traffic shift or a hard cutover.
 {: shortdesc}
 
 {{site.data.keyword.dlc_short}} refers to {{site.data.keyword.dl_short}} version 1.0, while {{site.data.keyword.dl_short}} refers to version 2.0, the current, actively offered service.
