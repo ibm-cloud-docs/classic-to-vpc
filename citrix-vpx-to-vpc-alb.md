@@ -15,7 +15,7 @@ subcollection: classic-to-vpc
 # Migrating Citrix VPX from classic infrastructure to a VPC application load balancer
 {: #citrix-vpx-to-vpc-alb}
 
-Migrate your {{site.data.keyword.vpx_full_reg}} {{site.data.keyword.loadbalancer_short}} from {{site.data.keyword.cloud}} classic infrastructure to a {{site.data.keyword.vpc_full}} application load balancer (ALB) by re-creating your configuration with native cloud capabilities.
+Migrate your {{site.data.keyword.vpx_full_reg}} {{site.data.keyword.loadbalancer_short}} from {{site.data.keyword.cloud}} classic infrastructure to {{site.data.keyword.vpc_full}} application load balancer (ALB) by re-creating your configuration with native cloud capabilities.
 {: shortdesc}
 
 ## Understanding the migration
