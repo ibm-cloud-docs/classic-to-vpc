@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-30"
+lastupdated: "2026-12-11"
 
 keywords: image template migration, IBM Cloud VPC, migrate image template, custom image, migrate virtual server, classic to vpc
 
@@ -12,10 +12,10 @@ subcollection: classic-to-vpc
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Migrating image templates to IBM Cloud VPC: A step-by-step guide
+# Migrating image templates to {{site.data.keyword.vpc_short}}: A step-by-step guide
 {: #migrate-image-template-to-vpc}
 
-Learn how to migrate a virtual server instance from the classic infrastructure to IBM Cloud Virtual Private Cloud by capturing its image and importing.
+Learn how to migrate a virtual server instance from classic infrastructure to {{site.data.keyword.vpc_full}} by capturing its image and importing it as a custom image.
 {: shortdesc}
 
 Capturing a virtual server instance image from the Classic infrastructure isn't supported for LinuxONE (s390x processor architecture).

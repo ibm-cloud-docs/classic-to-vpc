@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-30"
+lastupdated: "2026-12-11"
 
 keywords: internet access, IBM Cloud VPC, troubleshoot internet, floating IP, public gateway, network ACL, classic to vpc migration
 
@@ -14,11 +14,11 @@ content-type: troubleshoot
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Troubleshooting internet access for VPC applications
+# Why can't my application access the internet?
 {: #troubleshoot-vpc-internet-access-issues}
 {: troubleshoot}
 
-Resolve issues with your VPC application accessing the public internet by checking floating IP, security groups, and network acls including ibm cloud.
+Your application that is running on {{site.data.keyword.vsi_is_short}} cannot connect to public internet sites.
 {: shortdesc}
 
 ## What is happening?

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-30"
+lastupdated: "2026-12-11"
 
 keywords: classic compute resources, infrastructure migration, VPC infrastructure, IBM Cloud VPC, classic virtual server instance
 
@@ -12,10 +12,10 @@ subcollection: classic-to-vpc
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Migrating classic compute resources IBM Cloud VPC: Discovery planning
+# Discovering classic compute resources for migration to {{site.data.keyword.vpc_short}}
 {: #discover-classic-compute-resources}
 
-Discover and document classic compute resources before migrating to IBM Cloud Virtual Private Cloud infrastructure, including virtual servers and storage.
+Discover and document your classic compute resources, including virtual servers, before you migrate to {{site.data.keyword.vpc_full}} infrastructure.
 {: shortdesc}
 
 This approach helps ensure that you can plan capacity, cost, and migration approach accurately.
